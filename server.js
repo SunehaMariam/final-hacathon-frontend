@@ -12,11 +12,16 @@ const app = express();
 app.use(express.json());
 app.use(cors({
   origin: [
-    "https://final-hacathon-backend.vercel.app/", // deployed frontend
+    "https://final-hacathon-backend.vercel.app", // deployed frontend
     "http://localhost:5173" // local dev frontend
   ],
+   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   credentials: true
 }));
+
+ 
+
+
 
 // API routes
 app.use("/api/auth", require("./routes/authRoutes"));
