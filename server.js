@@ -12,7 +12,7 @@ const app = express();
 app.use(express.json());
 app.use(cors({
   origin: [
-    "https://heckathon-frontend-tan.vercel.app", // deployed frontend
+    "https://final-hacathon-backend.vercel.app/", // deployed frontend
     "http://localhost:5173" // local dev frontend
   ],
   credentials: true
